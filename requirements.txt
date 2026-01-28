@@ -1,0 +1,20 @@
+# Core
+pandas
+numpy
+
+# Hugging Face ecosystem
+transformers
+datasets
+evaluate
+bert-score
+sentence-transformers
+
+# LangChain + vector store
+langchain
+langchain-community
+langchain-huggingface
+langchain-chroma
+langchain-text-splitters
+
+# LLM and backend
+torch
